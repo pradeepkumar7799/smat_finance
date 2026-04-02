@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Agriculture AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🌾 Smart Agriculture AI</h1>
+
+<form id="cropForm">
+    <input type="number" id="N" placeholder="Nitrogen" required>
+    <input type="number" id="P" placeholder="Phosphorus" required>
+    <input type="number" id="K" placeholder="Potassium" required>
+    <input type="number" id="temperature" placeholder="Temperature" required>
+    <input type="number" id="humidity" placeholder="Humidity" required>
+    <input type="number" id="ph" placeholder="pH" required>
+    <input type="number" id="rainfall" placeholder="Rainfall" required>
+
+    <button type="submit">Predict Crop</button>
+</form>
+
+<h2 id="result"></h2>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
